@@ -1,0 +1,6 @@
+{
+  "name": "Chạm Sen Hậu Giang — The Cocoon",
+  "description": "Triển lãm trực tuyến Chạm Sen Hậu Giang của The Cocoon Original Vietnam: Khám phá bản đồ Đảo Sen 2.5D, Trạm Gacha Sự Thật Cánh Sen, Vòng Quay May Mắn, Hỏi đáp AI cùng Bác Học Sen và nhận Voucher 30% đơn đầu tiên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
